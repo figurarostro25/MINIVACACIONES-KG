@@ -261,6 +261,86 @@
             box-shadow: 0 4px 15px rgba(0,0,0,0.03);
         }
 
+        .content-section { margin: 24px 20px; }
+        .content-section .section-title { margin: 0 0 6px; }
+        .section-intro { color: var(--text-muted); font-size: 14px; margin: 0 0 14px; }
+        .destination-grid, .shopping-grid, .restaurant-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 12px;
+        }
+        .photo-card, .info-card {
+            background: var(--white);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            min-width: 0;
+        }
+        .photo-card img, .restaurant-photo {
+            width: 100%;
+            height: 145px;
+            object-fit: cover;
+            display: block;
+            background: var(--light-gray);
+        }
+        .photo-copy, .info-copy { padding: 14px; }
+        .photo-copy h3, .info-copy h3 { margin: 0 0 6px; color: var(--primary-dark); font-size: 17px; }
+        .photo-copy p, .info-copy p { margin: 0 0 9px; font-size: 13px; color: var(--text-muted); }
+        .detail-line { font-size: 12px; color: var(--text-main); margin: 5px 0; }
+        .link-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+        .small-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 9px 11px;
+            border-radius: 9px;
+            background: #e0f2fe;
+            color: #075985;
+            text-decoration: none;
+            font-size: 12px;
+            font-weight: 700;
+            min-height: 40px;
+            box-sizing: border-box;
+        }
+        .small-link.whatsapp { background: #dcfce7; color: #166534; }
+        .price-note {
+            background: #fffbeb;
+            border-left: 4px solid var(--accent-gold);
+            color: #78350f;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 13px;
+            margin-top: 12px;
+        }
+        .booking-form {
+            background: var(--white);
+            padding: 16px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            display: grid;
+            gap: 11px;
+        }
+        .booking-form label { display: grid; gap: 5px; font-size: 13px; font-weight: 700; color: var(--primary-dark); }
+        .booking-form input, .booking-form select, .booking-form textarea {
+            width: 100%;
+            min-height: 44px;
+            padding: 10px 11px;
+            box-sizing: border-box;
+            border: 1px solid #cbd5e1;
+            border-radius: 9px;
+            background: #fff;
+            color: var(--text-main);
+            font: inherit;
+            font-size: 14px;
+        }
+        .booking-form textarea { min-height: 80px; resize: vertical; }
+        .booking-form .btn-request { border: 0; cursor: pointer; margin-top: 2px; }
+        @media (max-width: 420px) {
+            .content-section { margin-left: 14px; margin-right: 14px; }
+            .destination-grid, .shopping-grid, .restaurant-grid { grid-template-columns: 1fr; }
+            .photo-card img, .restaurant-photo { height: 175px; }
+        }
+
         .service-item {
             padding: 18px 0;
             border-bottom: 1px solid var(--light-gray);
@@ -426,9 +506,10 @@
         </div>
 
         <div class="payment-banner">
-            <strong>Aceptamos Pagos con:</strong><br>
-            Tarjeta de Crédito, Transferencia, Yappi y Cash
-            <span class="en-sub" style="color: #ccfbf1; margin-top: 5px;">We accept Credit Card, Bank Transfer, Yappi and Cash</span>
+            <strong>Formas de pago disponibles</strong><br>
+            Efectivo · Yappy · Transferencia bancaria
+            <span class="en-sub" style="color: #ccfbf1; margin-top: 5px;">Card payments are temporarily unavailable.</span>
+            <span class="en-sub" style="color: #ccfbf1;">Los pagos con tarjeta están suspendidos temporalmente.</span>
         </div>
 
         <div class="accordion-container">
@@ -526,9 +607,9 @@
             <div class="service-item">
                 <div class="s-info">
                     <div class="s-name">Contratación por Día<span class="en-sub">Daily Hire (Day/Night)</span></div>
-                    <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Negociable + Combustible</div>
+                    <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">8 horas con chofer y combustible incluido</div>
                 </div>
-                <div class="s-price">$60 - $100</div>
+                <div class="s-price">$150</div>
             </div>
             <div class="service-item">
                 <div class="s-info">
@@ -551,6 +632,78 @@
                 <div class="s-price" style="font-size: 14px;">Consultar</div>
             </div>
         </div>
+
+        <section class="content-section" id="tours">
+            <h2 class="section-title">Tours fotográficos por Panamá</h2>
+            <p class="section-intro">Recorridos privados para disfrutar la ciudad, sus vistas y su historia con tiempo para tomar fotos.</p>
+            <div class="destination-grid">
+                <article class="photo-card">
+                    <img loading="lazy" src="https://lp-cms-production.imgix.net/2024-08/Panama-helovi-GettyImages-666380836-RFC.jpeg?auto=format&fit=crop&w=900&q=80" alt="Paseo y skyline junto a la Cinta Costera">
+                    <div class="photo-copy"><h3>Cinta Costera</h3><p>Brisa marina, áreas verdes y el contraste entre la bahía y los rascacielos. Ideal para fotos al atardecer.</p><div class="detail-line"><strong>Duración:</strong> 2 horas · <strong>Desde:</strong> $45 por vehículo</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Cinta+Costera+Panama" target="_blank" rel="noopener">Ver mapa</a></div></div>
+                </article>
+                <article class="photo-card">
+                    <img loading="lazy" src="https://cdn.shopify.com/s/files/1/0466/8027/7158/files/calzada-amador-panama.jpg?v=1680826364" alt="Paisaje de la Calzada de Amador">
+                    <div class="photo-copy"><h3>Calzada de Amador</h3><p>Un paseo entre el Pacífico y la entrada del Canal, con marinas, palmeras y vistas del skyline.</p><div class="detail-line"><strong>Duración:</strong> 3 horas · <strong>Desde:</strong> $65 por vehículo</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Calzada+de+Amador+Panama" target="_blank" rel="noopener">Ver mapa</a></div></div>
+                </article>
+                <article class="photo-card">
+                    <img loading="lazy" src="https://panamacascoviejo.com/wp-content/uploads/2023/03/casco-viejo-walking-tour-a-pie-panama-edificios-buildings-1-600x597.jpeg" alt="Arquitectura colorida del Casco Antiguo">
+                    <div class="photo-copy"><h3>Casco Antiguo</h3><p>Calles coloniales, plazas, balcones y rincones llenos de historia y color. Se recomienda caminar con calzado cómodo.</p><div class="detail-line"><strong>Duración:</strong> 3 horas · <strong>Desde:</strong> $65 por vehículo</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Casco+Antiguo+Panama" target="_blank" rel="noopener">Ver mapa</a></div></div>
+                </article>
+                <article class="photo-card">
+                    <img loading="lazy" src="https://media.ecotvpanama.com/p/f7b8fb5477d3221d19f374e3434c5a70/adjuntos/323/imagenes/018/429/0018429631/855x0/smart/canal-panama-reducira-transito-3-octubrepng.png" alt="Barco pasando por las esclusas de Miraflores">
+                    <div class="photo-copy"><h3>Esclusas de Miraflores</h3><p>Observa el tránsito de barcos y conoce cómo funciona el Canal en el centro de visitantes. El paso de buques depende del horario de operación.</p><div class="detail-line"><strong>Duración:</strong> 3–4 horas · <strong>Traslado desde:</strong> $85 por vehículo</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Centro+de+Visitantes+de+Miraflores" target="_blank" rel="noopener">Ver mapa</a><a class="small-link" href="https://visitcanaldepanama.com/es/sitios-de-interes/centro-de-visitantes-de-miraflores/" target="_blank" rel="noopener">Entradas y horarios</a></div></div>
+                </article>
+            </div>
+            <div class="price-note"><strong>Día completo en Ciudad de Panamá: $150 por vehículo.</strong> Incluye chofer, hasta 8 horas y combustible. Precio de ejemplo para hasta 4 pasajeros; entradas, comidas y horas adicionales se cotizan aparte. Confirma disponibilidad y ruta por WhatsApp.</div>
+        </section>
+
+        <section class="content-section" id="compras">
+            <h2 class="section-title">Dónde comprar</h2>
+            <p class="section-intro">Elige el centro comercial según lo que buscas. Toca el mapa para abrir la ubicación desde tu teléfono.</p>
+            <div class="shopping-grid">
+                <article class="info-card"><div class="info-copy"><h3>Albrook Mall</h3><p>Gran variedad de tiendas, moda, artículos de uso diario, souvenirs y mercancía popular; también encontrarás almacenes de marcas conocidas.</p><div class="detail-line"><strong>Zona:</strong> Albrook, junto a la terminal nacional.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Albrook+Mall+Panama" target="_blank" rel="noopener">Abrir Google Maps</a><a class="small-link" href="https://www.albrookmall.com/locales" target="_blank" rel="noopener">Ver tiendas</a></div></div></article>
+                <article class="info-card"><div class="info-copy"><h3>Metro Mall</h3><p>Tiendas de marcas, promociones frecuentes y opciones outlet según la temporada y el comercio.</p><div class="detail-line"><strong>Zona:</strong> Avenida Domingo Díaz, San Miguelito.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Metro+Mall+Panama" target="_blank" rel="noopener">Abrir Google Maps</a><a class="small-link" href="https://metromallonline.com/panama/tiendas" target="_blank" rel="noopener">Ver tiendas</a></div></div></article>
+                <article class="info-card"><div class="info-copy"><h3>Multiplaza Panamá</h3><p>Centro comercial de marcas exclusivas y lujo. Su directorio incluye firmas como Gucci, Dolce &amp; Gabbana y Hermès; confirma disponibilidad directamente con cada tienda.</p><div class="detail-line"><strong>Zona:</strong> Vía Israel.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Multiplaza+Panama" target="_blank" rel="noopener">Abrir Google Maps</a><a class="small-link" href="https://multiplaza.com/panama/tiendas" target="_blank" rel="noopener">Ver tiendas</a></div></div></article>
+            </div>
+        </section>
+
+        <section class="content-section" id="colon">
+            <h2 class="section-title">Colón: Zona Libre y Canal</h2>
+            <p class="section-intro">Una excursión de día completo para conocer el lado atlántico del país y combinar compras con historia.</p>
+            <article class="info-card"><div class="info-copy"><h3>Ruta sugerida · 8–10 horas</h3><p>Visita la Zona Libre de Colón (el acceso puede requerir autorización y está sujeto a sus reglas), el Centro de Visitantes de Agua Clara y el área histórica de San Lorenzo, según horarios y condiciones del día.</p><div class="detail-line"><strong>Qué esperar:</strong> recorrido largo por carretera, vistas del Canal en el Atlántico y tiempo para paradas. Lleva identificación y confirma el acceso antes de salir.</div><div class="detail-line"><strong>Transporte privado:</strong> estimado desde $190 por vehículo con chofer y combustible; entradas, comidas y permisos no incluidos. Precio final según ruta y tiempo.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Zona+Libre+de+Colon+Panama" target="_blank" rel="noopener">Zona Libre · mapa</a><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Centro+de+Visitantes+Agua+Clara+Colon" target="_blank" rel="noopener">Agua Clara · mapa</a><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Fort+San+Lorenzo+Colon+Panama" target="_blank" rel="noopener">San Lorenzo · mapa</a></div></div></article>
+        </section>
+
+        <section class="content-section" id="san-blas">
+            <h2 class="section-title">San Blas · Guna Yala</h2>
+            <article class="info-card"><div class="info-copy"><h3>Excursión de día completo · 12–14 horas</h3><p>Playas e islas de aguas turquesa en territorio Guna. El viaje suele salir de madrugada e incluye tramos por carretera de montaña y lancha; sigue siempre las indicaciones de tu operador local.</p><div class="detail-line"><strong>Costo orientativo:</strong> $150–$220 por persona, según isla, transporte, lancha, comida y temporada. Confirmar qué incluye y disponibilidad al reservar.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Guna+Yala+Panama" target="_blank" rel="noopener">Ver zona en Google Maps</a></div></div></article>
+        </section>
+
+        <section class="content-section" id="restaurantes">
+            <h2 class="section-title">Restaurantes recomendados</h2>
+            <p class="section-intro">Algunas opciones para probar sabores locales y otras cocinas. Consulta horarios y disponibilidad antes de ir.</p>
+            <div class="restaurant-grid">
+                <article class="photo-card"><img class="restaurant-photo" loading="lazy" src="https://www.albrookmall.com/images/2021/Tiendas/Dinosaurio/trapiche2.jpeg" alt="Fachada de El Trapiche en Albrook Mall"><div class="photo-copy"><h3>El Trapiche · panameña</h3><p>Comida típica: hojaldres, sancocho y sabores del interior.</p><div class="detail-line">Sucursal en Albrook Mall y otras ubicaciones de la ciudad.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=El+Trapiche+Albrook+Mall+Panama" target="_blank" rel="noopener">Mapa</a><a class="small-link" href="https://www.eltrapicherestaurante.com/ubicaciones" target="_blank" rel="noopener">Sucursales y contacto</a></div></div></article>
+                <article class="photo-card"><img class="restaurant-photo" loading="lazy" src="https://resizer.otstatic.com/v2/photos/large/1/25693981.jpg" alt="Entrada del restaurante Diablicos en el Casco Antiguo"><div class="photo-copy"><h3>Diablicos · panameña</h3><p>Platos tradicionales y ambiente folklórico en el Casco Antiguo.</p><div class="detail-line">Avenida Central con calle 3. Reservas: +507 228-9495.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Restaurante+Diablicos+Casco+Antiguo+Panama" target="_blank" rel="noopener">Mapa</a><a class="small-link" href="tel:+5072289495">Llamar</a><a class="small-link" href="https://www.panamadiablicos.com/" target="_blank" rel="noopener">Sitio web</a></div></div></article>
+                <article class="info-card"><div class="info-copy"><h3>Maito · cocina panameña contemporánea</h3><p>Una propuesta de autor que combina ingredientes locales e influencias de distintas culturas.</p><div class="detail-line">Coco del Mar. Se recomienda reservar.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Maito+Restaurant+Panama" target="_blank" rel="noopener">Mapa</a><a class="small-link" href="https://maitopanama.com/" target="_blank" rel="noopener">Reservas e información</a></div></div></article>
+                <article class="info-card"><div class="info-copy"><h3>Restaurantes internacionales</h3><p>En Multiplaza y Amador hay opciones de cocina italiana, japonesa, parrilla, mariscos y cafés. Revisa directorios y disponibilidad directamente con cada local.</p><div class="link-row"><a class="small-link" href="https://multiplaza.com/panama/restaurantes" target="_blank" rel="noopener">Restaurantes en Multiplaza</a><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=restaurantes+Calzada+de+Amador" target="_blank" rel="noopener">Comer en Amador · mapa</a></div></div></article>
+            </div>
+        </section>
+
+        <section class="content-section" id="reserva">
+            <h2 class="section-title">Reserva tu recorrido por WhatsApp</h2>
+            <p class="section-intro">Completa los datos y se abrirá WhatsApp con el mensaje listo para enviar a Mini-Vac.</p>
+            <form class="booking-form" id="bookingForm">
+                <label>Nombre<input name="nombre" autocomplete="name" required placeholder="Tu nombre"></label>
+                <label>Tour o servicio<select name="tour" required><option value="">Selecciona una opción</option><option>Cinta Costera</option><option>Calzada de Amador</option><option>Casco Antiguo</option><option>Esclusas de Miraflores</option><option>Día completo en Ciudad de Panamá</option><option>Colón y Zona Libre</option><option>San Blas · Guna Yala</option><option>Traslado privado</option></select></label>
+                <label>Fecha<input type="date" name="fecha" required></label>
+                <label>Hora de inicio<input type="time" name="hora" required></label>
+                <label>Lugar de recogida<input name="lugar" required placeholder="Hotel, aeropuerto o dirección"></label>
+                <label>Pasajeros<input type="number" name="pasajeros" min="1" max="8" value="1" required></label>
+                <label>Notas adicionales<textarea name="notas" placeholder="Paradas, equipaje o preguntas"></textarea></label>
+                <button class="btn-request" type="submit">Continuar por WhatsApp</button>
+            </form>
+            <p class="detail-line">Al abrirse WhatsApp, revisa el mensaje y presiona Enviar para completar la solicitud.</p>
+        </section>
 
         <div class="card">
             <h3>🤝 Más que un viaje <span class="en-sub">More than a trip</span></h3>
@@ -628,6 +781,22 @@
     </a>
 
     <script type="text/javascript">
+        document.getElementById('bookingForm').addEventListener('submit', function (event) {
+            event.preventDefault();
+            const data = new FormData(event.currentTarget);
+            const message = [
+                'Hola Gasper, quiero solicitar una reserva con Mini-Vac.',
+                'Nombre: ' + data.get('nombre'),
+                'Tour/servicio: ' + data.get('tour'),
+                'Fecha: ' + data.get('fecha'),
+                'Hora: ' + data.get('hora'),
+                'Lugar de recogida: ' + data.get('lugar'),
+                'Pasajeros: ' + data.get('pasajeros'),
+                'Notas: ' + (data.get('notas') || 'Sin notas')
+            ].join('\n');
+            window.open('https://wa.me/50762464619?text=' + encodeURIComponent(message), '_blank', 'noopener');
+        });
+
         function googleTranslateElementInit() {
           new google.translate.TranslateElement({pageLanguage: 'es', includedLanguages: 'en,es', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
         }
