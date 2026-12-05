@@ -455,6 +455,29 @@
         }
         .wifi-modal.active { display: block; }
 
+    
+        .holiday-snow {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 999;
+            contain: strict;
+        }
+        .holiday-snowflake {
+            position: absolute;
+            top: -8vh;
+            color: rgba(255,255,255,.9);
+            text-shadow: 0 1px 4px rgba(15,23,42,.55);
+            user-select: none;
+            animation: holiday-snowfall linear infinite;
+        }
+        @keyframes holiday-snowfall {
+            to { transform: translate3d(var(--drift), 110vh, 0) rotate(360deg); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .holiday-snow { display: none; }
+        }
     </style>
 </head>
 <body>
@@ -467,8 +490,8 @@
         
         <div class="header">
             <div class="promo-badge">
-                🚘 Uber Confort con 20% al 35% Descuento
-                <span class="en-sub" style="color: #fca5a5;">Uber Comfort with 20% to 35% Discount</span>
+                🚘 Chofer privado desde $15 por hora
+                <span class="en-sub" style="color: #b91c1c;">Private chauffeur from $15 per hour</span>
             </div>
             
             <div class="logo-composite">
@@ -479,8 +502,8 @@
             
             <h1 class="title">Mini-Vac</h1>
             <div style="color: var(--text-muted); font-weight: 500;">
-                Transporte & Destinos VIP
-                <span class="en-sub">VIP Transport & Destinations</span>
+                Tu guía local para recorrer, comprar y disfrutar Panamá
+                <span class="en-sub">Your local companion to explore, shop and enjoy Panama</span>
             </div>
         </div>
 
@@ -523,8 +546,9 @@
                 </summary>
                 <div class="accordion-content">
                     <p>Mi nombre es <strong>Gasper Rodriguez</strong>, dueño de Mini-Vac. Soy una persona muy humana, con gran potencial y hago este negocio para expandir mis amistades y conexiones empresariales.</p>
-                    <p>Cuenten conmigo como su apoyo local: traslados, recorridos, orientación en la ciudad o simplemente alguien de confianza con quien conversar.</p>
-                    <p><strong>El auto está 100% disponible al instante.</strong> Atención exclusiva e inmediata. Precio según sus necesidades (Negociable).</p>
+                    <p>Cuenten conmigo como su apoyo local para tours fotográficos, visitas a lugares de interés, compras y salidas nocturnas. Puedes reservar un auto con chofer por horas y contar con acompañamiento durante tu día en Panamá.</p>
+                    <p>También puedo ayudarte a tomar fotos, orientarte en la ciudad, acompañarte a pie en el mall y echarte una mano con tus paquetes. Un servicio seguro, cómodo y confiable, adaptado al recorrido que quieras hacer.</p>
+                    <p><strong>Tarifa base: $15 por hora.</strong> Cuéntame tu plan y coordinamos duración, ruta y combustible.</p>
                     
                     <div class="team-note">
                         <strong>👥 Nuestro Equipo:</strong> Contamos con 3 anfitriones/conductores panameños y un anfitrión colombiano experimentado con amplia trayectoria en transporte en Colombia. <em>(Sujetos a disponibilidad)</em>.
@@ -539,20 +563,20 @@
         </div>
 
         <div class="section-title">
-            Opciones de Vehículos
-            <span class="en-sub">Vehicle Options</span>
+            Tu recorrido con chofer privado
+            <span class="en-sub">Your private chauffeured outing</span>
         </div>
 
         <div class="vehicles-grid">
             
             <div class="vehicle-card">
                 <h3 class="v-title">Toyota Yaris 2024</h3>
-                <div class="v-rate">Tarifa: Uber Priority</div>
+                <div class="v-rate">Servicio privado Mini-Vac</div>
                 <div class="v-desc">
                     Sedán Standard Nuevo. Incluye acompañamiento y atención exclusiva.
                     <span class="en-sub">New Standard Sedan. Includes escort and exclusive attention.</span>
                 </div>
-                <div class="v-price">$12 <span style="font-size:14px; font-weight:500; color:var(--text-muted)">/ hora (hour)</span></div>
+                <div class="v-price">$15 <span style="font-size:14px; font-weight:500; color:var(--text-muted)">/ hora (hour)</span></div>
                 
                 <a href="https://wa.me/50762464619?text=Hola%20Gasper,%20me%20interesa%20reservar%20el%20Toyota%20Yaris%202024" class="btn-request" target="_blank">
                     <svg style="width:18px;height:18px" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01C17.18 3.03 14.69 2 12.04 2m0 1.88c2.15 0 4.17.84 5.7 2.36a8.03 8.03 0 0 1 2.33 5.67c0 4.44-3.61 8.05-8.03 8.05-1.46 0-2.89-.4-4.13-1.15l-.3-.18-3.07.81.82-2.99-.19-.31a8.04 8.04 0 0 1-1.18-4.22c0-4.44 3.6-8.04 8.05-8.04"/></svg>
@@ -562,7 +586,7 @@
 
             <div class="vehicle-card vip">
                 <h3 class="v-title">Toyota Corolla Cross 2025</h3>
-                <div class="v-rate">Tarifa: Uber Confort (-25/30%)</div>
+                <div class="v-rate">Chofer privado · SUV</div>
                 <div class="v-desc">
                     Camioneta SUV. Suspensión silenciosa, mayor capacidad y máximo confort VIP.
                     <span class="en-sub">SUV. Quiet suspension, more capacity and maximum VIP comfort.</span>
@@ -577,7 +601,7 @@
 
             <div class="vehicle-card cargo">
                 <h3 class="v-title">Mitsubishi L200 4x4</h3>
-                <div class="v-rate">Tarifa: Uber Confort / Black</div>
+                <div class="v-rate">Traslados y carga según recorrido</div>
                 <div class="v-desc">
                     Doble Cabina Nueva 2024. Ideal para traslado de mercancía más pesada.
                     <span class="en-sub">New Double Cabin 2024. Ideal for heavier freight transfer.</span>
@@ -600,17 +624,17 @@
         <div class="service-list">
             <div class="service-item">
                 <div class="s-info">
-                    <div class="s-name">Contratación por Hora<span class="en-sub">Hourly Hire</span></div>
-                    <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">+ Combustible (Fuel)</div>
+                    <div class="s-name">Chofer privado por hora<span class="en-sub">Private chauffeur by the hour</span></div>
+                    <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Tarifa base; combustible se coordina según recorrido</div>
                 </div>
-                <div class="s-price">$15</div>
+                <div class="s-price">$15 <span style="font-size:12px; font-weight:500; color:var(--text-muted)">/hr</span></div>
             </div>
             <div class="service-item">
                 <div class="s-info">
-                    <div class="s-name">Contratación por Día<span class="en-sub">Daily Hire (Day/Night)</span></div>
-                    <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">8 horas con chofer y combustible incluido</div>
+                    <div class="s-name">Acompañamiento durante el día<span class="en-sub">Daytime personal accompaniment</span></div>
+                    <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Lugares de interés, compras, fotos y salidas nocturnas · reserva por horas</div>
                 </div>
-                <div class="s-price">$150</div>
+                <div class="s-price">$15 <span style="font-size:12px; font-weight:500; color:var(--text-muted)">/hr</span></div>
             </div>
             <div class="service-item">
                 <div class="s-info">
@@ -621,10 +645,10 @@
             </div>
             <div class="service-item">
                 <div class="s-info">
-                    <div class="s-name">Acompañamiento<span class="en-sub">Youth / Seniors Escort</span></div>
-                    <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Adultos mayores, menores, etc.</div>
+                    <div class="s-name">Acompañamiento a pie en centros comerciales<span class="en-sub">Walking accompaniment at shopping malls</span></div>
+                    <div style="font-size: 12px; color: var(--text-muted); margin-top: 4px;">Orientación, fotos y ayuda con tus paquetes</div>
                 </div>
-                <div class="s-price">$15 - $20 <span style="font-size:12px; font-weight:500; color:var(--text-muted)">/hr</span></div>
+                <div class="s-price">$15 <span style="font-size:12px; font-weight:500; color:var(--text-muted)">/hr</span></div>
             </div>
             <div class="service-item">
                 <div class="s-info">
@@ -636,31 +660,39 @@
 
         <section class="content-section" id="tours">
             <h2 class="section-title">Tours fotográficos por Panamá</h2>
-            <p class="section-intro">Recorridos privados para disfrutar la ciudad, sus vistas y su historia con tiempo para tomar fotos.</p>
+            <p class="section-intro">Recorridos privados desde $15 por hora para descubrir la ciudad con calma. Tu chofer te acompaña entre los puntos de interés y puede ayudarte a tomar fotos durante el paseo.</p>
             <div class="destination-grid">
                 <article class="photo-card">
-                    <img loading="lazy" src="https://lp-cms-production.imgix.net/2024-08/Panama-helovi-GettyImages-666380836-RFC.jpeg?auto=format&fit=crop&w=900&q=80" alt="Paseo y skyline junto a la Cinta Costera">
-                    <div class="photo-copy"><h3>Cinta Costera</h3><p>Brisa marina, áreas verdes y el contraste entre la bahía y los rascacielos. Ideal para fotos al atardecer.</p><div class="detail-line"><strong>Duración y precio:</strong> Según el plan. Consulta por WhatsApp.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Cinta+Costera+Panama" target="_blank" rel="noopener">Ver mapa</a></div></div>
+                    <img loading="lazy" src="/assets/tour-panama-couple.webp" alt="Pareja sonriente posando frente al letrero de Panamá en la Cinta Costera">
+                    <div class="photo-copy"><h3>Cinta Costera</h3><p>Brisa marina, áreas verdes y el contraste entre la bahía y los rascacielos. Ideal para fotos al atardecer.</p><div class="detail-line">Foto de ejemplo: pareja sonriente junto al letrero de Panamá.</div><div class="detail-line"><strong>Duración y precio:</strong> Según el plan. Consulta por WhatsApp.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Cinta+Costera+Panama" target="_blank" rel="noopener">Ver mapa</a></div></div>
                 </article>
                 <article class="photo-card">
                     <img loading="lazy" src="https://cdn.shopify.com/s/files/1/0466/8027/7158/files/calzada-amador-panama.jpg?v=1680826364" alt="Paisaje de la Calzada de Amador">
                     <div class="photo-copy"><h3>Calzada de Amador</h3><p>Un paseo entre el Pacífico y la entrada del Canal, con marinas, palmeras y vistas del skyline.</p><div class="detail-line"><strong>Duración y precio:</strong> Según el plan. Consulta por WhatsApp.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Calzada+de+Amador+Panama" target="_blank" rel="noopener">Ver mapa</a></div></div>
                 </article>
                 <article class="photo-card">
-                    <img loading="lazy" src="https://panamacascoviejo.com/wp-content/uploads/2023/03/casco-viejo-walking-tour-a-pie-panama-edificios-buildings-1-600x597.jpeg" alt="Arquitectura colorida del Casco Antiguo">
-                    <div class="photo-copy"><h3>Casco Antiguo</h3><p>Calles coloniales, plazas, balcones y rincones llenos de historia y color. Se recomienda caminar con calzado cómodo.</p><div class="detail-line"><strong>Duración y precio:</strong> Según el plan. Consulta por WhatsApp.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Casco+Antiguo+Panama" target="_blank" rel="noopener">Ver mapa</a></div></div>
+                    <img loading="lazy" src="/assets/tour-casco-group.jpg" alt="Visitantes recorriendo una plaza histórica del Casco Antiguo de Panamá">
+                    <div class="photo-copy"><h3>Casco Antiguo</h3><p>Plazas coloniales, balcones y rincones llenos de historia. El grupo de ejemplo recorre una plaza del Casco Antiguo.</p><div class="detail-line">Foto de ejemplo: visitantes en una plaza histórica.</div><div class="detail-line"><strong>Duración y precio:</strong> Según el plan. Consulta por WhatsApp.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Casco+Antiguo+Panama" target="_blank" rel="noopener">Ver mapa</a></div></div>
+                </article>
+                <article class="photo-card">
+                    <img loading="lazy" src="/assets/tour-panama-sign-group.jpg" alt="Grupo de turistas sonrientes frente al letrero iluminado de Panamá">
+                    <div class="photo-copy"><h3>Foto junto al letrero de Panamá</h3><p>Una parada alegre para llevarse una foto de recuerdo en grupo.</p><div class="detail-line">Imagen de ejemplo proporcionada para el recorrido.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Panama+Sign+Cinta+Costera" target="_blank" rel="noopener">Ver mapa</a></div></div>
+                </article>
+                <article class="photo-card">
+                    <img loading="lazy" src="/assets/tour-skyline-group.jpg" alt="Grupo de visitantes sonriendo con el skyline de Ciudad de Panamá">
+                    <div class="photo-copy"><h3>Recuerdos con el skyline</h3><p>También podemos hacer una parada para fotos grupales con las vistas modernas de la ciudad.</p><div class="detail-line">Imagen de ejemplo proporcionada para el recorrido.</div></div>
                 </article>
                 <article class="photo-card">
                     <img loading="lazy" src="https://media.ecotvpanama.com/p/f7b8fb5477d3221d19f374e3434c5a70/adjuntos/323/imagenes/018/429/0018429631/855x0/smart/canal-panama-reducira-transito-3-octubrepng.png" alt="Barco pasando por las esclusas de Miraflores">
                     <div class="photo-copy"><h3>Esclusas de Miraflores</h3><p>Observa el tránsito de barcos y conoce cómo funciona el Canal en el centro de visitantes. El paso de buques depende del horario de operación.</p><div class="detail-line"><strong>Duración y precio:</strong> Según el plan. Consulta por WhatsApp.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Centro+de+Visitantes+de+Miraflores" target="_blank" rel="noopener">Ver mapa</a><a class="small-link" href="https://visitcanaldepanama.com/es/sitios-de-interes/centro-de-visitantes-de-miraflores/" target="_blank" rel="noopener">Entradas y horarios</a></div></div>
                 </article>
             </div>
-            <div class="price-note"><strong>Día completo en Ciudad de Panamá: $150 por vehículo.</strong> Incluye chofer, hasta 8 horas y combustible. Precio de ejemplo para hasta 4 pasajeros; entradas, comidas y horas adicionales se cotizan aparte. Confirma disponibilidad y ruta por WhatsApp.</div>
+            <div class="price-note"><strong>Arma tu día en Ciudad de Panamá desde $15 por hora.</strong> Puedes combinar varios lugares, compras y paradas para fotos con un chofer disponible durante el recorrido. Combustible, entradas y comidas se coordinan según el plan. Confirma duración y ruta por WhatsApp.</div>
         </section>
 
         <section class="content-section" id="compras">
             <h2 class="section-title">Dónde comprar</h2>
-            <p class="section-intro">Elige el centro comercial según lo que buscas. Toca el mapa para abrir la ubicación desde tu teléfono.</p>
+            <p class="section-intro">Elige el centro comercial según lo que buscas. Si lo deseas, puedo acompañarte a pie, ayudarte a orientarte, tomar fotos y llevar tus paquetes hasta el vehículo. Toca el mapa para ver la ubicación.</p>
             <div class="shopping-grid">
                 <article class="info-card"><div class="info-copy"><h3>Albrook Mall</h3><p>Gran variedad de tiendas, moda, artículos de uso diario, souvenirs y mercancía popular; también encontrarás almacenes de marcas conocidas.</p><div class="detail-line"><strong>Zona:</strong> Albrook, junto a la terminal nacional.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Albrook+Mall+Panama" target="_blank" rel="noopener">Abrir Google Maps</a><a class="small-link" href="https://www.albrookmall.com/locales" target="_blank" rel="noopener">Ver tiendas</a></div></div></article>
                 <article class="info-card"><div class="info-copy"><h3>Metro Mall</h3><p>Tiendas de marcas, promociones frecuentes y opciones outlet según la temporada y el comercio.</p><div class="detail-line"><strong>Zona:</strong> Avenida Domingo Díaz, San Miguelito.</div><div class="link-row"><a class="small-link" href="https://www.google.com/maps/search/?api=1&query=Metro+Mall+Panama" target="_blank" rel="noopener">Abrir Google Maps</a><a class="small-link" href="https://metromallonline.com/panama/tiendas" target="_blank" rel="noopener">Ver tiendas</a></div></div></article>
@@ -804,5 +836,30 @@
     </script>
     <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
+
+    <script>
+        (() => {
+            const today = new Date();
+            const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (today.getMonth() !== 11 || reducedMotion) return;
+
+            const layer = document.createElement('div');
+            layer.className = 'holiday-snow';
+            layer.setAttribute('aria-hidden', 'true');
+            for (let i = 0; i < 34; i += 1) {
+                const flake = document.createElement('span');
+                flake.className = 'holiday-snowflake';
+                flake.textContent = i % 5 === 0 ? '✦' : '❄';
+                flake.style.left = Math.random() * 100 + '%';
+                flake.style.fontSize = (8 + Math.random() * 10) + 'px';
+                flake.style.opacity = (0.35 + Math.random() * 0.55).toFixed(2);
+                flake.style.animationDuration = (9 + Math.random() * 13) + 's';
+                flake.style.animationDelay = (-Math.random() * 20) + 's';
+                flake.style.setProperty('--drift', (Math.random() * 80 - 40) + 'px');
+                layer.appendChild(flake);
+            }
+            document.body.appendChild(layer);
+        })();
+    </script>
 </body>
 </html>
