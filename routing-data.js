@@ -6,7 +6,7 @@
     pacifica:['Punta Pacífica','Hospital Punta Pacifica, Panama City, Panama'],
     point:['The Point · Punta Paitilla','The Point, Punta Paitilla, Panama City, Panama'],
     sortis:['Sortis · Obarrio','Sortis Hotel, Obarrio, Panama City, Panama'],
-    costa:['Costa del Este · Marriott','Residence Inn by Marriott Panama City, Costa del Este, Panama'],
+    costa:['Costa del Este · Westin Marriott','The Westin Panama, Avenida La Rotonda, Costa del Este, Panama City, Panama'],
     multi:['Multiplaza Panamá','Multiplaza Pacific Mall, Via Israel, Panama City, Panama'],
     tocumen:['Aeropuerto de Tocumen (PTY)','Tocumen International Airport, Terminal 2, Panama'],
     blb:['Aeropuerto Panamá Pacífico (BLB)','Panama Pacifico International Airport, Panama'],
