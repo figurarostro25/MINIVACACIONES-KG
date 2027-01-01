@@ -43,7 +43,7 @@
     if(back)url+='&waypoints='+encodeURIComponent(dest);
     map.href=url;map.hidden=false;
     const message='Hola Mini-Vac, quiero consultar '+(back?'ida y vuelta':'ida')+' de '+places[a][0]+' a '+places[b][0]+'. Estimado '+money(cost.total)+' ('+km.toFixed(1)+' km).'+(minutes?' Demora prevista '+minutes+' min.':'')+' ¿Me confirmas el precio?';
-    chat.href='https://wa.me/50760876684?text='+encodeURIComponent(message);chat.hidden=false;
+    chat.href='https://wa.me/50762464619?text='+encodeURIComponent(message);chat.hidden=false;
   }
   async function updateRoute(){
     const n=++request;if(controller)controller.abort();
